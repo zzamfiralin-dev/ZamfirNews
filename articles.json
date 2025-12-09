@@ -1,0 +1,24 @@
+{
+  "articles": [
+    {
+      "title": "\u0218tire Actualitate 1",
+      "content": "Con\u021binut exemplu.",
+      "category": "actualitate"
+    },
+    {
+      "title": "\u0218tire Politic\u0103 1",
+      "content": "Con\u021binut exemplu.",
+      "category": "politica"
+    },
+    {
+      "title": "\u0218tire Sport 1",
+      "content": "Con\u021binut exemplu.",
+      "category": "sport"
+    },
+    {
+      "title": "\u0218tire Tech 1",
+      "content": "Con\u021binut exemplu.",
+      "category": "tech"
+    }
+  ]
+}
