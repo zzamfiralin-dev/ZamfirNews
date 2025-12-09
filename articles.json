@@ -1,1 +1,85 @@
-{"articles": []}
+{
+  "breaking": "Alegeri locale: actualizări în timp real. Detalii pe ZamfirNews.",
+  "articles": [
+    {
+      "id": 1,
+      "title": "Criză politică — negocieri de ultimă oră",
+      "excerpt": "Partidele se reunesc pentru a discuta formarea unui nou guvern.",
+      "content": "Text complet al articolului de politică, analiză și reacții.",
+      "category": "politica",
+      "date": "2025-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Economia crește — date oficiale arată o creștere de 2%",
+      "excerpt": "Institutul Național de Statistică publică date optimiste.",
+      "content": "Analiza completă a creșterii economice și implicațiile pentru piață.",
+      "category": "economic",
+      "date": "2025-12-07"
+    },
+    {
+      "id": 3,
+      "title": "Fotbal: Dinamo câștigă derby-ul",
+      "excerpt": "Un meci spectaculos s-a încheiat cu scorul 2-1.",
+      "content": "Detalii, statistici și declarații ale antrenorilor.",
+      "category": "sport",
+      "date": "2025-12-06"
+    },
+    {
+      "id": 4,
+      "title": "Startup românesc lansează produs nou",
+      "excerpt": "O echipă românească lansează o aplicație inovatoare.",
+      "content": "Interviu cu fondatorii și planurile de extindere.",
+      "category": "tech",
+      "date": "2025-12-05"
+    },
+    {
+      "id": 5,
+      "title": "Incendiu într-un bloc din centrul orașului",
+      "excerpt": "Pompierii au intervenit prompt; nu sunt victime.",
+      "content": "Cronologia evenimentelor și declarațiile ISU.",
+      "category": "local",
+      "date": "2025-12-04"
+    },
+    {
+      "id": 6,
+      "title": "Analiză: ce înseamnă noua lege pentru companii",
+      "excerpt": "Explicăm pe scurt schimbările esențiale.",
+      "content": "Text complet explicativ cu exemple practice.",
+      "category": "economic",
+      "date": "2025-12-03"
+    },
+    {
+      "id": 7,
+      "title": "Top 10 gadgeturi pentru 2026",
+      "excerpt": "Ghidul anual cu cele mai interesante gadgeturi.",
+      "content": "Recenzii scurte și recomandări.",
+      "category": "tech",
+      "date": "2025-12-02"
+    },
+    {
+      "id": 8,
+      "title": "Știre actualitate: trafic restricționat pe A1",
+      "excerpt": "Lucrări la infrastructură pe sensul de mers spre capitală.",
+      "content": "Harta și detaliile restricțiilor.",
+      "category": "actualitate",
+      "date": "2025-12-01"
+    },
+    {
+      "id": 9,
+      "title": "Editorial: viitorul media în România",
+      "excerpt": "Reflecții asupra schimbărilor din presa locală.",
+      "content": "Editorial complet.",
+      "category": "politica",
+      "date": "2025-11-30"
+    },
+    {
+      "id": 10,
+      "title": "Cultură: festival de iarnă anunțat",
+      "excerpt": "Artiști naționali și internaționali în program.",
+      "content": "Programul și biletele disponibile.",
+      "category": "local",
+      "date": "2025-11-28"
+    }
+  ]
+}

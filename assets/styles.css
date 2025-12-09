@@ -1,0 +1,37 @@
+
+:root{
+  --red:#e00000; --bg:#f7f7f7; --muted:#666; --card:#ffffff; --dark:#121212;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#111;line-height:1.5}
+a{color:inherit}
+.header{
+  background:#000;color:#fff;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1000;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08)
+}
+.header .brand{display:flex;align-items:center;gap:12px}
+.header .brand img{height:38px}
+.header nav{display:flex;align-items:center;gap:14px}
+.header nav a{color:#fff;text-decoration:none;font-weight:600;padding:6px 8px;border-radius:6px}
+.header nav a:hover{background:rgba(255,255,255,0.04)}
+.header .controls{display:flex;gap:8px;align-items:center}
+.breaking{background:var(--red);color:#fff;padding:10px 14px;font-weight:700;overflow:hidden}
+.breaking .ticker{display:inline-block;white-space:nowrap;animation:scroll 16s linear infinite}
+@keyframes scroll{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+.container{max-width:1200px;margin:28px auto;padding:0 18px}
+.hero{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+.main-card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+.side-card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.article-card{display:flex;gap:12px;align-items:flex-start;border-radius:10px;padding:12px;background:var(--card);box-shadow:0 6px 18px rgba(0,0,0,0.04);border-left:6px solid var(--red)}
+.article-card h3{margin:0;font-size:18px}
+.kicker{color:var(--muted);font-size:13px;margin-bottom:6px}
+.footer{background:#111;color:#ccc;padding:26px;text-align:center;margin-top:36px}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .header nav{display:none}
+}
+.dark{background:var(--dark);color:#ddd}
+.dark .header{background:#0b0b0b}
+.dark .main-card,.dark .side-card,.dark .article-card{background:#131313;box-shadow:none}

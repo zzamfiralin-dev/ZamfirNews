@@ -1,25 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8">
-  <title>ZamfirNews</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZamfirNews — Cele mai noi știri din România</title>
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<header>
-  <h1>ZamfirNews</h1>
-  <p>Știri din România</p>
+<header class="header">
+  <div class="brand"><img src="assets/logo.png" alt="ZamfirNews"><div style="font-weight:700">Zamfir<span style="color:var(--red)">News</span></div></div>
+  <nav>
+    <a href="index.html">Acasă</a>
+    <a href="category.html?cat=actualitate">Actualitate</a>
+    <a href="category.html?cat=politica">Politică</a>
+    <a href="category.html?cat=sport">Sport</a>
+    <a href="category.html?cat=tech">Tech</a>
+    <a href="category.html?cat=local">Local</a>
+    <a href="category.html?cat=economic">Economic</a>
+  </nav>
+  <div class="controls"><button id="darkToggle" aria-label="Toggle dark">🌙</button></div>
 </header>
-<main>
-  <section class="news">
-    <article>
-      <h2>Primul articol</h2>
-      <p>Acesta este un exemplu de articol de știri.</p>
-    </article>
+<div class="breaking"><div class="ticker"><span id="breakingText">Loading breaking news...</span></div></div>
+<main class="container">
+  <section class="hero">
+    <div id="featured"></div>
+    <aside>
+      <div id="asideList"></div>
+    </aside>
   </section>
+  <section class="grid" id="list"></section>
 </main>
-<footer>
-  © 2025 ZamfirNews
-</footer>
+<footer class="footer">© 2025 ZamfirNews — Toate drepturile rezervate.</footer>
+<script src="assets/scripts.js"></script>
 </body>
 </html>
